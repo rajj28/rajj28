@@ -1,47 +1,36 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/receipts-compact-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/receipts-compact-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/receipts-dark.svg">
-  <img src="assets/receipts-light.svg" width="100%" alt="Terminal. whoami: Ruturaj Sonkamble, AI engineer, Pune. I build agents that act on real systems, then measure if they got it right. tail receipts.log: argus, 0 LLM calls over 10 runs and 5 of 5 hidden bugs caught; racelab, 0 of 50 bad commits versus 45 to 48 of 50 for blind retry; verdict, judge-bias correction raised rank agreement from tau 0.669 to 0.877; anomaly, 38 times faster than real time on a 6 GB laptop GPU.">
-</picture>
+I'm Ruturaj, an AI engineer in Pune. I build agents that act on real systems, then measure if they got it right.
 
 At **Concentrix** I built the retrieval, tool calling and order API integration for a voice agent that handles **500–2,000 live customer calls a day**, and cut its backend response time from **500 ms to 100 ms**.
 
 **Twice a winner at IIT Bombay:** 1st of 200+ teams in NPCI's DigiPay Pro (Techfest 2024), and the Eureka AWS Hackathon (E-Summit 2025).
 
-### Watch them work
+### Things I've built
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://youtu.be/q6cub8XBAmU"><img src="assets/cover-argus-video.png" width="100%" alt="Argus: 5 of 5 planted bugs caught, 0 false alarms. Play the demo."></a><br><sub><a href="https://github.com/rajj28/argus">Code</a> · <a href="https://rajj28.github.io/argus-live/">Recorded evidence</a></sub></td>
-<td width="50%" valign="top"><a href="https://youtu.be/EuBbR1fjryw"><img src="assets/cover-verdict-video.png" width="100%" alt="VERDICT: rank agreement rose from tau 0.669 to 0.877. Play the demo."></a><br><sub><a href="https://github.com/rajj28/verdict">Code</a> · <a href="https://verdict-vercel-eight.vercel.app">Live preview</a></sub></td>
+<td width="50%" valign="top"><a href="https://youtu.be/q6cub8XBAmU"><img src="assets/argus.jpg" width="100%" alt="Argus checking a drone cockpit against the simulator"></a><br><b>Argus</b>: tests a live drone cockpit and caught 5 of 5 planted bugs with no false alarms.<br><sub><a href="https://youtu.be/q6cub8XBAmU">Video</a> · <a href="https://github.com/rajj28/argus">Code</a> · <a href="https://rajj28.github.io/argus-live/">Recorded runs</a></sub></td>
+<td width="50%" valign="top"><a href="https://youtu.be/l9waQI26_Lg"><img src="assets/rayba.jpg" width="100%" alt="RAYBA Business Suite sign-in screen"></a><br><b>RAYBA</b>: billing, stock and factory system for 50 stores. I am the only engineer.<br><sub><a href="https://youtu.be/l9waQI26_Lg">Video</a> · client work, private code</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://youtu.be/J3jybSyzpRE"><img src="assets/cover-continuity-video.png" width="100%" alt="Continuity: 87 release checks across 5 markets. Play the demo."></a><br><sub><a href="https://github.com/rajj28/continuity">Code</a></sub></td>
-<td width="50%" valign="top"><a href="https://youtu.be/gXOd0potqp4"><img src="assets/cover-untangle-video.png" width="100%" alt="Untangle: $28,100 of invoices settled by moving $2,200 in a sandbox demo. Play the demo."></a><br><sub><a href="https://github.com/rajj28/untangle">Code</a></sub></td>
+<td width="50%" valign="top"><a href="https://gigspaid.com"><img src="assets/gigspaid.jpg" width="100%" alt="GigsPaid home page"></a><br><b>GigsPaid</b>: paid tech gigs where the first claim wins.<br><sub><a href="https://gigspaid.com">Live site</a> · <a href="https://github.com/rajj28/gigspaid">Code</a></sub></td>
+<td width="50%" valign="top"><a href="https://github.com/rajj28/creviio"><img src="assets/creviio.jpg" width="100%" alt="Creviio dashboard"></a><br><b>Creviio</b>: brand deals, inbox and invoices for creators. 400+ users.<br><sub><a href="https://github.com/rajj28/creviio">Code</a></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://youtu.be/ShTWKqChFVQ"><img src="assets/cover-xp-video.png" width="100%" alt="xp: agent flag reads took half the time over MCP. Play the demo."></a><br><sub><a href="https://github.com/rajj28/xp">Code</a> · <a href="https://rajj28.github.io/xp/">Results</a></sub></td>
-<td width="50%" valign="top"><a href="https://youtu.be/l9waQI26_Lg"><img src="assets/cover-rayba-video.png" width="100%" alt="RAYBA Business Suite: 50 stores, one engineer, 467 automated tests. Play the demo."></a><br><sub>Client work, private code</sub></td>
+<td width="50%" valign="top"><a href="https://youtu.be/EuBbR1fjryw"><img src="assets/verdict.jpg" width="100%" alt="VERDICT home page"></a><br><b>VERDICT</b>: hackathon judging that corrects for harsh and lenient judges.<br><sub><a href="https://youtu.be/EuBbR1fjryw">Video</a> · <a href="https://verdict-vercel-eight.vercel.app">Live preview</a> · <a href="https://github.com/rajj28/verdict">Code</a></sub></td>
+<td width="50%" valign="top"><a href="https://youtu.be/gXOd0potqp4"><img src="assets/untangle.jpg" width="100%" alt="Untangle home page"></a><br><b>Untangle</b>: finds loops of unpaid invoices and cancels them. Sandbox demo: $28,100 settled by moving $2,200.<br><sub><a href="https://youtu.be/gXOd0potqp4">Video</a> · <a href="https://github.com/rajj28/untangle">Code</a></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://rajj28.github.io/racelab/"><img src="assets/racelab.jpg" width="100%" alt="RaceLab demo page"></a><br><b>RaceLab</b>: what agents do when the data changes mid-decision. 0 of 50 bad commits, against 45 to 48 for blind retry.<br><sub><a href="https://rajj28.github.io/racelab/">Live demo</a> · <a href="https://github.com/rajj28/racelab">Code</a></sub></td>
+<td width="50%" valign="top"><a href="https://youtu.be/J3jybSyzpRE"><img src="assets/continuity.jpg" width="100%" alt="Continuity release control room"></a><br><b>Continuity</b>: 87 release checks for a film across 5 markets.<br><sub><a href="https://youtu.be/J3jybSyzpRE">Video</a> · <a href="https://github.com/rajj28/continuity">Code</a></sub></td>
 </tr>
 </table>
 
-### More builds
+**No screen to show, but worth reading**
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://rajj28.github.io/racelab/"><img src="assets/cover-racelab.png" width="100%" alt="RaceLab: 0 of 50 bad commits against 45 to 48 of 50 for blind retry."></a><br><sub><a href="https://github.com/rajj28/racelab">Code</a> · <a href="https://rajj28.github.io/racelab/">Live demo</a></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/rajj28/cardboard-nle"><img src="assets/cover-cardboard-nle.png" width="100%" alt="Cardboard NLE: 0 wrong out of 12,522 frames checked."></a><br><sub><a href="https://github.com/rajj28/cardboard-nle">Code</a></sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/rajj28/bolna-collections-agent"><img src="assets/cover-bolna-collections-agent.png" width="100%" alt="Hinglish collections voice agent with a 22-case red-team suite."></a><br><sub><a href="https://github.com/rajj28/bolna-collections-agent">Code</a></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/rajj28/gpu-fleet-operator"><img src="assets/cover-gpu-fleet-operator.png" width="100%" alt="GPU fleet operator: 56 tests that need no cluster."></a><br><sub><a href="https://github.com/rajj28/gpu-fleet-operator">Code</a></sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://gigspaid.com"><img src="assets/cover-gigspaid.png" width="100%" alt="GigsPaid: paid gigs where the first claim wins, 318 tests."></a><br><sub><a href="https://github.com/rajj28/gigspaid">Code</a> · <a href="https://gigspaid.com">Live site</a></sub></td>
-<td width="50%" valign="top"><a href="https://github.com/rajj28/creviio"><img src="assets/cover-creviio.png" width="100%" alt="Creviio: brand deals for creators, 400+ users."></a><br><sub><a href="https://github.com/rajj28/creviio">Code</a></sub></td>
-</tr>
-</table>
+- [Hinglish collections voice agent](https://github.com/rajj28/bolna-collections-agent): call flow, tools and a red-team suite, with the cases I ran marked.
+- [GPU fleet operator](https://github.com/rajj28/gpu-fleet-operator): Go control plane for GPU hosts, with 56 tests that need no cluster.
+- [xp](https://github.com/rajj28/xp): run any shell command as an A/B experiment. [Video](https://youtu.be/ShTWKqChFVQ) · [Results](https://rajj28.github.io/xp/)
+- [Cardboard NLE](https://github.com/rajj28/cardboard-nle): browser video editor, 0 wrong out of 12,522 frames checked.
 
 ### How I build
 

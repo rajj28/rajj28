@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.jpg">
-  <img src="assets/header-light.jpg" width="100%" alt="Misty hills">
+  <img src="assets/header-light.jpg" width="100%" alt="Manhattan skyline at golden hour, photo by Mike Chrisemer on Unsplash">
 </picture>
 
 I'm Ruturaj, an AI engineer in Pune. I build agents that act on real systems, then measure if they got it right.
